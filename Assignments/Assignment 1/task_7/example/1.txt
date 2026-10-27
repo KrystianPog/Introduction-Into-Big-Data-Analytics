@@ -1,0 +1,45 @@
+Introduction into Big Data analytics
+ Assignment 1- Linux/Unix Basics
+ Janusz Szwabi´nski
+ Most of the big data solutions are using Linux as the underlying platform. This
+ is why Linux and Bash (one of the popular Linux shells) skills are an absolute
+ must for anyone that wants to work with Data Science...
+ Tasks
+ Task 1 Go through the ”The Linux command line for beginners” tutorial at
+ https://ubuntu.com/tutorials/.
+ Task 2 Run the vimtutor command in CLI and go through the tutorial.
+ Task 3 Write a pipeline that converts (recursively!) a directory structure full
+ of .wav files to .mp3 ones.
+ Task 4 Write a bash script that, given a directory of text files, prints the 10
+ most common words in those files (across all files).
+ Task 5 Write a bash script that checks whether all the links in the https:
+ //www.w3.org/Consortium/Member/List web page work and reports the
+ ones that do not. You can check whether a link works by inspecting the
+ HTTP return header for 404 errors.
+ Task 7 Implement a case-insensitive spell checker. Given an input file, it
+ should report all words not in the dictionary. You can use the dictionary
+ f
+ ile from https://raw.githubusercontent.com/dwyl/english-words/
+ master/words.txt.
+ Important notes
+ 1. Most of the computers in the labs are dual-boot systems with both Win
+dows and Ubuntu (a flavor of Linux) installed. Just choose the right
+ operating system after switching on a computer.
+ 2. MacOS belongs to the family of Unix systems, but it uses zsh as the
+ default shell. Change it to bash for this assignment.
+ 3. If you are using a Windows operating system on your computer and you
+ would like to set up an environment for the assignments at home, there
+ are several options1
+ (a) WSL subsystem on Windows 10 (see https://www.youtube.com/
+ watch?v=Cvrqmq9A3tA&ab_channel=TraversyMedia),
+ (b) Linux installation within a virtual machine (e.g. VirtualBox, look
+ for an installation tutorial at https://ubuntu.com/tutorials/),
+ (c) Wubifor Ubuntu(https://github.com/hakuna-m/wubiuefi/releases),
+ 1I suggest to choose Ubuntu as your first Linux distribution, but any other distro will do
+ the job as well.
+ 1
+(d) a regular dual-boot system
+ (https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/),
+ (e) get rid of Windows and replace it with Linux ;)
+ Bibliography
+ 1. The Linux Documentation Project, https://tldp.org/

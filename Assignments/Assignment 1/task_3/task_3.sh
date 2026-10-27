@@ -1,0 +1,1 @@
+find . -type f -name '*.wav' | xargs -P 2 -I {} lame {}
